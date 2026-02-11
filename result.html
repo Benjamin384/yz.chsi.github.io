@@ -65,38 +65,54 @@
       margin: 10px;
       font-size: 15px;
       color: #333;
+      text-align: left;
     }
 
     .content {
       background-color: white;
-      padding: 15px;
+      padding: 20px 15px;
       margin: 10px;
       border-radius: 8px;
       box-shadow: 0 2px 6px rgba(0,0,0,0.1);
     }
 
-    .item {
-      display: flex;
-      justify-content: space-between;
-      padding: 15px 0;
-      border-bottom: 1px solid #eee;
+    /* 关键：Grid 两列布局 */
+    .row {
+      display: grid;
+      grid-template-columns: 70px 1fr; /* 左列70px，右列自适应 */
+      gap: 10px;
+      padding: 10px 0;
       font-size: 18px;
+      line-height: 1.5;
     }
 
-    .item:last-child {
-      border-bottom: none;
+    .label {
+      text-align: left;
+      font-weight: normal;
+    }
+
+    .value {
+      text-align: left;
+    }
+
+    .total-row .value {
+      font-weight: bold;
+      color: #d32f2f;
+      font-size: 20px;
     }
 
     .remark {
-      margin-top: 15px;
+      margin-top: 20px;
       font-size: 14px;
       color: #666;
+      padding-top: 15px;
+      border-top: 1px solid #eee;
+      text-align: left;
     }
   </style>
 </head>
 <body>
 
-  <!-- 头部 -->
   <div class="header">
     <div class="logo">
       <img src="https://via.placeholder.com/30x30?text=🎓" alt="Logo" />
@@ -108,55 +124,56 @@
     </div>
   </div>
 
-  <!-- 标题横幅 -->
   <div class="banner">
     2026年部分考生初试成绩查询
   </div>
 
-  <!-- 提示信息 -->
   <div class="notice">
     招生单位说明：成绩复查具体安排及要求请关注西南交通大学研究生院网站。
   </div>
 
-  <!-- 成绩内容 -->
   <div class="content">
-    <div class="item">
-      <span>姓名</span>
-      <span>石磊</span>
+    <div class="row">
+      <div class="label">姓名</div>
+      <div class="value">石磊</div>
     </div>
-    <div class="item">
-      <span>报名号</span>
-      <span>502399709</span>
+    <div class="row">
+      <div class="label">报名号</div>
+      <div class="value">502399709</div>
     </div>
-    <div class="item">
-      <span>总分</span>
-      <span>396</span>
+    <div class="row">
+      <div class="label">总分</div>
+      <div class="value">396</div>
     </div>
-    <div class="item">
-      <span>第一门</span>
-      <span>(101) 思想政治理论：67</span>
+    <div class="row">
+      <div class="label">第一门</div>
+      <div class="value">(101) 思想政治理论：67</div>
     </div>
-    <div class="item">
-      <span>第二门</span>
-      <span>(201) 英语一：68</span>
+    <div class="row">
+      <div class="label">第二门</div>
+      <div class="value">(201) 英语一：68</div>
     </div>
-    <div class="item">
-      <span>第三门</span>
-      <span>(301) 数学一：137</span>
+    <div class="row">
+      <div class="label">第三门</div>
+      <div class="value">(301) 数学一：137</div>
     </div>
-    <div class="item">
-      <span>第四门</span>
-      <span>(408) 计算机学科专业基础：124</span>
+    <div class="row">
+      <div class="label">第四门</div>
+      <div class="value">(408) 计算机学科专业基础：124</div>
     </div>
-    <div class="item">
-      <span>备注</span>
-      <span>无</span>
+    <div class="row">
+      <div class="label">备注</div>
+      <div class="value">无</div>
     </div>
+
     <div class="remark">
       本系统所有数据均为招生单位提供，招生单位对查询结果负责解释。
     </div>
   </div>
 
 </body>
+</html>
+</body>
 
 </html>
+
